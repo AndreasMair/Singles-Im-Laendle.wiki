@@ -5,7 +5,7 @@ Hier entsteht ein Grundgerüst, das Konzept für jede aktuell gängige Webapplik
 Entwicklungsumgebung phpstorm: https://www.jetbrains.com/phpstorm/
 Sourcen:                       https://github.com/AndreasMair/Singles-Im-Laendle/src
 
-Step 1: Datenbankzugriffsschicht
+1: Datenbankzugriffsschicht
 Datenbank bleibt solange MYSQL, bis es nimmer geht, evtl. durch Indexierung wie elasticsearch erweitert. Aktuell haben wir aber kein Performacneproblem und das soll auch so bleiben.
 
 1.1 Zunächst werden Klassen mittels Lucene erstellt.
